@@ -5,6 +5,22 @@ The smart contract was deployed and verified on the Ethereum Sepolia testnet and
 
 ---
 
+🌐 Deployment Details
+
+Network: Ethereum Sepolia Testnet
+
+Contract Address: 0x7EEE44184F2Edabe7Cc3Fe79A623Df40A7466694
+
+Explorer: https://sepolia.etherscan.io/
+
+🔄 Token Operations Tested
+
+Balance check using balanceOf
+
+Token transfer using transfer
+
+Wallet-to-wallet transfer verified on-chain
+
 ## 🚀 Features
 - ERC-20 compliant token
 - Fixed initial supply minted at deployment
@@ -33,3 +49,16 @@ The smart contract was deployed and verified on the Ethereum Sepolia testnet and
 constructor(uint256 initialSupply) ERC20("MyToken", "MTK") {
     _mint(msg.sender, initialSupply * 10 ** decimals());
 }
+
+
+📌 How to Deploy
+
+Open Remix IDE
+
+Paste the contract code
+
+Compile using Solidity 0.8.20
+
+Deploy using Injected Provider (MetaMask)
+
+Provide initial supply during deployment
